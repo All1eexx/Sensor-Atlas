@@ -259,7 +259,7 @@
     <string name="tz_flash">Kamera LED chaqnagichi</string>
     <string name="tz_pmic">Quvvat boshqaruvi IC (PMIC)</string>
     <string name="s_soc_temp_summary">Haroratlar xulosasi (CPU / GPU / Batareya / Sirt)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat: %3$s • Sirt: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Chiroq yorqinlik darajalari va kuchi</string>
     <string name="torch_lvl_fmt">Maks. daraja: %1$d • Standart: %2$d</string>
     <string name="action_torch_toggle">Almashtirish</string>

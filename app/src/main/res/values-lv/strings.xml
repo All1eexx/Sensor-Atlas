@@ -259,7 +259,7 @@
     <string name="tz_flash">Kameras LED zibspuldze</string>
     <string name="tz_pmic">Barošanas pārvaldības IC (PMIC)</string>
     <string name="s_soc_temp_summary">Temperatūru kopsavilkums (CPU / GPU / Akumulators / Virsma)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Akum.: %3$s • Virsma: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Lukturīša spilgtuma līmeņi un stiprums</string>
     <string name="torch_lvl_fmt">Maks. līmenis: %1$d • Noklusējums: %2$d</string>
     <string name="action_torch_toggle">Pārslēgt</string>

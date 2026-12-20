@@ -259,7 +259,7 @@
     <string name="tz_flash">ካሜራ LED ፍላሽ</string>
     <string name="tz_pmic">የኃይል አስተዳደር IC (PMIC)</string>
     <string name="s_soc_temp_summary">የሙቀቶች ማጠቃለያ (CPU / GPU / ባትሪ / ወለል)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • ባት: %3$s • ወለል: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">የባትሪ ብርሃን ደረጃዎች እና ጥንካሬ</string>
     <string name="torch_lvl_fmt">ከፍተኛ ደረጃ: %1$d • ነባሪ: %2$d</string>
     <string name="action_torch_toggle">ቀያይር</string>

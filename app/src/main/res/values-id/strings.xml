@@ -259,7 +259,7 @@
     <string name="tz_flash">Flash LED Kamera</string>
     <string name="tz_pmic">IC Manajemen Daya (PMIC)</string>
     <string name="s_soc_temp_summary">Ringkasan Suhu (CPU / GPU / Baterai / Permukaan)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat.: %3$s • Permukaan: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Tingkat Kecerahan &amp; Kekuatan Senter</string>
     <string name="torch_lvl_fmt">Level Maks: %1$d • Bawaan: %2$d</string>
     <string name="action_torch_toggle">Alihkan</string>

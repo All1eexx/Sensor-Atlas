@@ -259,7 +259,7 @@
     <string name="tz_flash">Kameran LED-salama</string>
     <string name="tz_pmic">Virranhallintapiiri (PMIC)</string>
     <string name="s_soc_temp_summary">Lämpötilojen yhteenveto (CPU / GPU / Akku / Pinta)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Akku: %3$s • Pinta: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Taskulampun kirkkaustasot ja teho</string>
     <string name="torch_lvl_fmt">Maks. taso: %1$d • Oletus: %2$d</string>
     <string name="action_torch_toggle">Vaihda</string>

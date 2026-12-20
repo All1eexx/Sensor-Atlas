@@ -259,7 +259,7 @@
     <string name="tz_flash">ကင်မရာ LED ဖလက်ရှ်</string>
     <string name="tz_pmic">ပါဝါစီမံခန့်ခွဲမှု IC (PMIC)</string>
     <string name="s_soc_temp_summary">အပူချိန် အနှစ်ချုပ် (CPU / GPU / ဘက်ထရီ / မျက်နှာပြင်)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • ဘက်ထရီ: %3$s • မျက်နှာပြင်: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">ဓာတ်မီး အလင်းအမှောင် အဆင့်များနှင့် အား</string>
     <string name="torch_lvl_fmt">အများဆုံး အဆင့်: %1$d • မူလ: %2$d</string>
     <string name="action_torch_toggle">ပြောင်းရန်</string>

@@ -259,7 +259,7 @@
     <string name="tz_flash">Lampa błyskowa LED aparatu</string>
     <string name="tz_pmic">Układ zarządzania zasilaniem (PMIC)</string>
     <string name="s_soc_temp_summary">Podsumowanie temperatur (CPU / GPU / bateria / powierzchnia)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat.: %3$s • Powierzchnia: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Średn: %2$s°C • Maks: %3$s°C</string>
     <string name="s_opt_torch_lvl">Poziomy jasności latarki i moc</string>
     <string name="torch_lvl_fmt">Maks. poziom: %1$d • Domyślny: %2$d</string>
     <string name="action_torch_toggle">Przełącz</string>

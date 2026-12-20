@@ -259,7 +259,7 @@
     <string name="tz_flash">कैमरा LED फ़्लैश</string>
     <string name="tz_pmic">पावर मैनेजमेंट IC (PMIC)</string>
     <string name="s_soc_temp_summary">तापमान सारांश (CPU / GPU / बैटरी / सतह)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • बैटरी: %3$s • सतह: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">फ़्लैशलाइट चमक स्तर और क्षमता</string>
     <string name="torch_lvl_fmt">अधिकतम स्तर: %1$d • डिफ़ॉल्ट: %2$d</string>
     <string name="action_torch_toggle">टॉगल करें</string>

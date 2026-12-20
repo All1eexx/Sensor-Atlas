@@ -259,7 +259,7 @@
     <string name="tz_flash">Kameros LED blykstė</string>
     <string name="tz_pmic">Maitinimo valdymo IC (PMIC)</string>
     <string name="s_soc_temp_summary">Temperatūrų suvestinė (CPU / GPU / Baterija / Paviršius)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat.: %3$s • Paviršius: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Žibintuvėlio ryškumo lygiai ir stiprumas</string>
     <string name="torch_lvl_fmt">Maks. lygis: %1$d • Numatytasis: %2$d</string>
     <string name="action_torch_toggle">Perjungti</string>

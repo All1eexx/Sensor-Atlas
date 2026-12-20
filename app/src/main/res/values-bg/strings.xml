@@ -259,7 +259,7 @@
     <string name="tz_flash">LED светкавица на камерата</string>
     <string name="tz_pmic">IC за управление на захранването (PMIC)</string>
     <string name="s_soc_temp_summary">Обобщение на температурите (CPU / GPU / Батерия / Повърхност)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Бат.: %3$s • Повърхност: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Нива на яркост и сила на фенерчето</string>
     <string name="torch_lvl_fmt">Макс. ниво: %1$d • По подразбиране: %2$d</string>
     <string name="action_torch_toggle">Превключване</string>

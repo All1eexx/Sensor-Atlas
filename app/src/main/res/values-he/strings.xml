@@ -259,7 +259,7 @@
     <string name="tz_flash">פלאש LED של המצלמה</string>
     <string name="tz_pmic">שבב ניהול חשמל (PMIC)</string>
     <string name="s_soc_temp_summary">סיכום טמפרטורות (CPU / GPU / סוללה / משטח)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • סוללה: %3$s • משטח: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">רמות בהירות ועוצמה של הפנס</string>
     <string name="torch_lvl_fmt">רמה מקס׳: %1$d • ברירת מחדל: %2$d</string>
     <string name="action_torch_toggle">החלף מצב</string>

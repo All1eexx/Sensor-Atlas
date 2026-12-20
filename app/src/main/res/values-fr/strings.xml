@@ -259,7 +259,7 @@
     <string name="tz_flash">Flash LED de l\'appareil photo</string>
     <string name="tz_pmic">Circuit de gestion d\'alimentation (PMIC)</string>
     <string name="s_soc_temp_summary">Résumé des températures (CPU / GPU / batterie / surface)</string>
-    <string name="temp_sum_fmt">CPU : %1$s • GPU : %2$s • Bat. : %3$s • Surface : %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Niveaux de luminosité et puissance de la torche</string>
     <string name="torch_lvl_fmt">Niveau max. : %1$d • Par défaut : %2$d</string>
     <string name="action_torch_toggle">Basculer</string>

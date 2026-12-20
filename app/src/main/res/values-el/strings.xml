@@ -259,7 +259,7 @@
     <string name="tz_flash">Φλας LED κάμερας</string>
     <string name="tz_pmic">IC διαχείρισης ισχύος (PMIC)</string>
     <string name="s_soc_temp_summary">Σύνοψη θερμοκρασιών (CPU / GPU / Μπαταρία / Επιφάνεια)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Μπατ.: %3$s • Επιφάνεια: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Επίπεδα φωτεινότητας &amp; ισχύς φακού</string>
     <string name="torch_lvl_fmt">Μέγ. επίπεδο: %1$d • Προεπιλογή: %2$d</string>
     <string name="action_torch_toggle">Εναλλαγή</string>

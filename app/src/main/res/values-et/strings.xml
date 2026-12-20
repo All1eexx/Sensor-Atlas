@@ -259,7 +259,7 @@
     <string name="tz_flash">Kaamera LED-välk</string>
     <string name="tz_pmic">Toitehalduse IC (PMIC)</string>
     <string name="s_soc_temp_summary">Temperatuuride kokkuvõte (CPU / GPU / Aku / Pind)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Aku: %3$s • Pind: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Taskulambi heledustasemed ja tugevus</string>
     <string name="torch_lvl_fmt">Maks. tase: %1$d • Vaikimisi: %2$d</string>
     <string name="action_torch_toggle">Lülita</string>

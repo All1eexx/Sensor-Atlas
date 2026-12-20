@@ -259,7 +259,7 @@
     <string name="tz_flash">LED blesk fotoaparátu</string>
     <string name="tz_pmic">IC správy napájení (PMIC)</string>
     <string name="s_soc_temp_summary">Přehled teplot (CPU / GPU / Baterie / Povrch)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat: %3$s • Povrch: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Úrovně jasu a síla svítilny</string>
     <string name="torch_lvl_fmt">Max. úroveň: %1$d • Výchozí: %2$d</string>
     <string name="action_torch_toggle">Přepnout</string>

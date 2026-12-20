@@ -259,7 +259,7 @@
     <string name="tz_flash">Камера LED жарқылы</string>
     <string name="tz_pmic">Қуат басқару IC (PMIC)</string>
     <string name="s_soc_temp_summary">Температуралар жиынтығы (CPU / GPU / Батарея / Беті)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Бат: %3$s • Беті: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Шам жарықтығы деңгейлері және қуаты</string>
     <string name="torch_lvl_fmt">Макс. деңгей: %1$d • Әдепкі: %2$d</string>
     <string name="action_torch_toggle">Ауыстыру</string>

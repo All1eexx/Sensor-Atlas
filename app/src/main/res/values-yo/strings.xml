@@ -259,7 +259,7 @@
     <string name="tz_flash">Fìlàṣì LED Kámẹ́rà</string>
     <string name="tz_pmic">IC Ìṣàkóso Agbára (PMIC)</string>
     <string name="s_soc_temp_summary">Àkópọ̀ ìwọ̀n otútù (CPU / GPU / Bátìrì / Ojú-ilẹ̀)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bát: %3$s • Ojú-ilẹ̀: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Àwọn ìpele ìmọ́lẹ̀ fìlàṣì àti agbára</string>
     <string name="torch_lvl_fmt">Ìpele tó pọ̀ jù: %1$d • Àìyípadà: %2$d</string>
     <string name="action_torch_toggle">Yípadà</string>

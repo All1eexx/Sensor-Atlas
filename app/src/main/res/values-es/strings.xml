@@ -259,7 +259,7 @@
     <string name="tz_flash">Flash LED de cámara</string>
     <string name="tz_pmic">CI de gestión de energía (PMIC)</string>
     <string name="s_soc_temp_summary">Resumen de temperaturas (CPU / GPU / batería / superficie)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat.: %3$s • Superficie: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Niveles de brillo e intensidad de linterna</string>
     <string name="torch_lvl_fmt">Nivel máx.: %1$d • Predeterminado: %2$d</string>
     <string name="action_torch_toggle">Alternar</string>

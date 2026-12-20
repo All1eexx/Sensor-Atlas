@@ -259,7 +259,7 @@
     <string name="tz_flash">LED-спалах камери</string>
     <string name="tz_pmic">Контролер живлення (PMIC)</string>
     <string name="s_soc_temp_summary">Зведення температур (CPU / GPU / батарея / поверхня)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Бат.: %3$s • Поверхня: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Рівні яскравості ліхтарика та потужність</string>
     <string name="torch_lvl_fmt">Макс. рівень: %1$d • Типовий: %2$d</string>
     <string name="action_torch_toggle">Перемкнути</string>

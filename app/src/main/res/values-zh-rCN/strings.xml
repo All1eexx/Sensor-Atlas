@@ -259,7 +259,7 @@
     <string name="tz_flash">相机 LED 闪光灯</string>
     <string name="tz_pmic">电源管理芯片（PMIC）</string>
     <string name="s_soc_temp_summary">温度摘要（CPU / GPU / 电池 / 表面）</string>
-    <string name="temp_sum_fmt">CPU：%1$s • GPU：%2$s • 电池：%3$s • 表面：%4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">手电筒亮度级别与强度</string>
     <string name="torch_lvl_fmt">最大级别：%1$d • 默认：%2$d</string>
     <string name="action_torch_toggle">切换</string>

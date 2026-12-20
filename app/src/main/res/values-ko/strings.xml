@@ -259,7 +259,7 @@
     <string name="tz_flash">카메라 LED 플래시</string>
     <string name="tz_pmic">전원 관리 IC(PMIC)</string>
     <string name="s_soc_temp_summary">온도 요약(CPU / GPU / 배터리 / 표면)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • 배터리: %3$s • 표면: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">손전등 밝기 단계 및 강도</string>
     <string name="torch_lvl_fmt">최대 단계: %1$d • 기본값: %2$d</string>
     <string name="action_torch_toggle">전환</string>

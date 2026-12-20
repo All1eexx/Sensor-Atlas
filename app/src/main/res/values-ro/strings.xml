@@ -259,7 +259,7 @@
     <string name="tz_flash">Bliț LED cameră</string>
     <string name="tz_pmic">IC gestionare alimentare (PMIC)</string>
     <string name="s_soc_temp_summary">Sumar temperaturi (CPU / GPU / Baterie / Suprafață)</string>
-    <string name="temp_sum_fmt">CPU: %1$s • GPU: %2$s • Bat: %3$s • Suprafață: %4$s</string>
+    <string name="temp_sum_fmt">Min: %1$s°C • Avg: %2$s°C • Max: %3$s°C</string>
     <string name="s_opt_torch_lvl">Niveluri luminozitate &amp; putere lanternă</string>
     <string name="torch_lvl_fmt">Nivel max.: %1$d • Implicit: %2$d</string>
     <string name="action_torch_toggle">Comută</string>
