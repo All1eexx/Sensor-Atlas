@@ -91,7 +91,8 @@ internal fun readVibrationSummary(context: Context): Pair<String, Boolean> {
         }
     if (!vib.hasVibrator()) return context.getString(R.string.val_not_supported) to false
     val isHd =
-        vib.hasAmplitudeControl() &&
+        Build.VERSION.SDK_INT >= 30 &&
+            vib.hasAmplitudeControl() &&
             vib.areAllPrimitivesSupported(VibrationEffect.Composition.PRIMITIVE_CLICK)
     return context.getString(if (isHd) R.string.hap_hd else R.string.hap_std) to true
 }
