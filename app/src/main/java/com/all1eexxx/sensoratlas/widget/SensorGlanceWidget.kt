@@ -52,7 +52,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 
-private data class WidgetMetrics(
+internal data class WidgetMetrics(
     val title: String,
     val refreshLabel: String,
     val battery: String,
@@ -128,7 +128,7 @@ class SensorGlanceWidget : GlanceAppWidget() {
 }
 
 @Composable
-private fun WidgetContent(metrics: WidgetMetrics) {
+internal fun WidgetContent(metrics: WidgetMetrics) {
     val context = LocalContext.current
     val mainComponent = ComponentName(context.packageName, "${context.packageName}.MainActivity")
     val prefs = currentState<Preferences>()
@@ -219,7 +219,7 @@ class SensorWidgetReceiver : GlanceAppWidgetReceiver() {
                 try {
                     glanceAppWidget.updateAll(context)
                 } finally {
-                    pendingResult.finish()
+                    pendingResult?.finish()
                 }
             }
         }

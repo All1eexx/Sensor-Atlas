@@ -9,6 +9,7 @@ import android.content.Context
 import android.content.pm.PackageManager
 import android.location.LocationListener
 import android.location.LocationManager
+import android.net.ConnectivityManager
 import android.net.wifi.WifiManager
 import android.os.Build
 import android.os.Handler
@@ -162,10 +163,11 @@ class DeepSystemCollector(
 
     private fun readLocalIp(): String =
         try {
-            NetworkInterface
-                .getNetworkInterfaces()
-                ?.toList()
-                ?.flatMap { it.inetAddresses.toList() }
+            val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+            val linkProps = cm.activeNetwork?.let { cm.getLinkProperties(it) }
+            linkProps
+                ?.linkAddresses
+                ?.map { it.address }
                 ?.firstOrNull { !it.isLoopbackAddress && it is Inet4Address }
                 ?.hostAddress ?: "-"
         } catch (_: Exception) {

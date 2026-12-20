@@ -14,7 +14,6 @@
     <string name="action_test">Test</string>
     <string name="action_vibrate">Vibrate</string>
     <string name="action_signal">Signal</string>
-
     <string name="cat_displays">Displays</string>
     <string name="cat_cellular">Cellular &amp; Radio</string>
     <string name="cat_wireless">Wi-Fi, Bluetooth, NFC &amp; IR</string>
@@ -28,13 +27,11 @@
     <string name="cat_system_security">System, Security &amp; Screen Capture</string>
     <string name="cat_user_data">Media, Databases &amp; Alarms</string>
     <string name="cat_touch_stylus">Touchscreen &amp; Stylus</string>
-
     <string name="spec_vendor">Vendor</string>
     <string name="spec_resolution">Resolution</string>
     <string name="stat_min">Min</string>
     <string name="stat_avg">Avg</string>
     <string name="stat_max">Max</string>
-
     <string name="s_disp_all">Displays (Primary / Default / Secondary)</string>
     <string name="s_disp_bright">Screen Brightness</string>
     <string name="s_deep_wall">Wallpaper Color Hints</string>
@@ -156,7 +153,7 @@
     <string name="val_dry">Dry</string>
     <string name="val_launched">Launched</string>
     <string name="val_media_fmt">Photos: %1$s • Videos: %2$s • Audio: %3$s</string>
-    <string name="val_comm_fmt">Contacts: %1$s • Events: %2$s • Calls: %3$s • SMS: %4$s</string>
+    <string name="val_comm_fmt">Contacts: %1$s • Events: %2$s</string>
     <string name="val_connected_cnt">Connected: %1$d</string>
     <string name="val_usb_fmt">%1$s • USB OTG: %2$d</string>
     <string name="val_gps_fmt">GPS: %1$s • %2$s (pts: %3$d, sat: %4$d)</string>
@@ -164,13 +161,13 @@
     <string name="val_cam_cnt">Cameras: %1$d</string>
     <string name="val_vol_fmt">Media: %1$d%% (%2$d / %3$d)</string>
     <string name="val_mic_fmt">Device: %1$s • Headset: %2$s</string>
-    <string name="val_wifi_fmt">%1$d MHz • %2$d Mbps • RSSI: %3$d dBm</string>
+    <string name="val_wifi_fmt">%1$s MHz • %2$d Mbps • RSSI: %3$d dBm</string>
     <string name="val_bt_on">ON • BLE: %1$d</string>
     <string name="val_power_fmt">PowerSave: %1$s • Doze: %2$s</string>
     <string name="val_scr_fmt">Screenshots: %1$d • Recording: %2$s</string>
     <string name="val_net_fmt">IPv4: %1$s • Multicast: %2$s</string>
     <string name="val_acc_fmt">%1$d (%2$d types)</string>
-    <string name="val_touch_fmt">%1$s • X=%2$d, Y=%3$d</string>
+    <string name="val_touch_fmt">%1$s • X: %2$d, Y: %3$d</string>
     <string name="val_multi_fmt">Pointers: %1$d • Pressure: %2$s • Size: %3$s</string>
     <string name="val_stylus_fmt">%1$s • Pressure: %2$s • Tilt: %3$d° • Orient: %4$d°</string>
     <string name="net_offline">Offline</string>
@@ -196,7 +193,7 @@
     <string name="widget_btn_save">Apply Widget</string>
     <string name="widget_btn_refresh">Refresh</string>
     <string name="widget_val_battery">Battery: %1$d%% (%2$s°C)</string>
-    <string name="widget_val_pressure">Pressure: %1$s hPa</string>
+    <string name="widget_val_pressure">Pressure: %1$s</string>
     <string name="widget_val_sensors">Sensors: %1$d</string>
     <string name="tel_home">Home</string>
     <string name="tel_roaming">Roaming</string>
@@ -361,4 +358,16 @@
     <string name="btn_clear">Clear</string>
     <string name="chip_active_only">Active (%1$d)</string>
     <string name="chip_all">All (%1$d)</string>
+    <string name="widget_description">Live system, battery, and sensor telemetry widget</string>
+    <string name="cat_audio">Audio &amp; Voice</string>
+    <string name="cat_system">System &amp; Security</string>
+    <string name="cat_touch">Touch &amp; Input</string>
+    <string name="cat_user">User &amp; Media</string>
+    <string name="s_ex_squeeze">Squeeze / Edge Grip Force</string>
+    <string name="s_ex_water">Submersion / Water Depth</string>
+    <string name="s_bio_auth">Biometric Authentication Status</string>
+    <string name="s_sys_pwr">Power Save &amp; Interactive State</string>
+    <string name="s_sys_dev">Developer Options, ADB &amp; Protection</string>
+    <string name="s_sys_cap">Screen Capture &amp; Recording Monitor</string>
+    <string name="s_ex_usb">USB Port Moisture &amp; Devices</string>
 </resources>

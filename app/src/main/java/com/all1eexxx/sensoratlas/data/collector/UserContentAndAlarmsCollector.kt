@@ -7,10 +7,8 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.provider.CalendarContract
-import android.provider.CallLog
 import android.provider.ContactsContract
 import android.provider.MediaStore
-import android.provider.Telephony
 import androidx.core.content.ContextCompat
 import com.all1eexxx.sensoratlas.R
 import com.all1eexxx.sensoratlas.domain.model.SensorCategory
@@ -51,15 +49,14 @@ class UserContentAndAlarmsCollector(
 
         val contactsCount = countRows(ContactsContract.Contacts.CONTENT_URI, Manifest.permission.READ_CONTACTS)
         val calendarCount = countRows(CalendarContract.Events.CONTENT_URI, Manifest.permission.READ_CALENDAR)
-        val callsCount = countRows(CallLog.Calls.CONTENT_URI, Manifest.permission.READ_CALL_LOG)
-        val smsCount = countRows(Telephony.Sms.CONTENT_URI, Manifest.permission.READ_SMS)
 
+        val isTiramisu = Build.VERSION.SDK_INT >= 33
         val imgPerm =
-            if (Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_IMAGES else Manifest.permission.READ_EXTERNAL_STORAGE
+            if (isTiramisu) Manifest.permission.READ_MEDIA_IMAGES else Manifest.permission.READ_EXTERNAL_STORAGE
         val vidPerm =
-            if (Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_VIDEO else Manifest.permission.READ_EXTERNAL_STORAGE
+            if (isTiramisu) Manifest.permission.READ_MEDIA_VIDEO else Manifest.permission.READ_EXTERNAL_STORAGE
         val audPerm =
-            if (Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_AUDIO else Manifest.permission.READ_EXTERNAL_STORAGE
+            if (isTiramisu) Manifest.permission.READ_MEDIA_AUDIO else Manifest.permission.READ_EXTERNAL_STORAGE
 
         val photos = countRows(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, imgPerm)
         val videos = countRows(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, vidPerm)
@@ -69,7 +66,7 @@ class UserContentAndAlarmsCollector(
             Build.VERSION.SDK_INT < 29 ||
                 ContextCompat.checkSelfPermission(
                     context,
-                    Manifest.permission.ACCESS_BACKGROUND_LOCATION
+                    Manifest.permission.ACCESS_BACKGROUND_LOCATION,
                 ) == PackageManager.PERMISSION_GRANTED
 
         val bgLocText = context.getString(if (bgLocGranted) R.string.val_granted else R.string.val_fg_only)
@@ -81,7 +78,7 @@ class UserContentAndAlarmsCollector(
                 SensorCategory.USER_DATA,
                 R.string.s_usr_alarm,
                 value = alarmText,
-                isSupported = true
+                isSupported = true,
             ),
             SensorEntry(
                 "usr_media",
@@ -89,15 +86,15 @@ class UserContentAndAlarmsCollector(
                 SensorCategory.USER_DATA,
                 R.string.s_usr_media,
                 value = context.getString(R.string.val_media_fmt, photos, videos, audios),
-                isSupported = true
+                isSupported = true,
             ),
             SensorEntry(
                 "usr_comm",
                 112,
                 SensorCategory.USER_DATA,
                 R.string.s_usr_comm,
-                value = context.getString(R.string.val_comm_fmt, contactsCount, calendarCount, callsCount, smsCount),
-                isSupported = true
+                value = context.getString(R.string.val_comm_fmt, contactsCount, calendarCount),
+                isSupported = true,
             ),
             SensorEntry(
                 "usr_bgloc",
@@ -105,7 +102,7 @@ class UserContentAndAlarmsCollector(
                 SensorCategory.USER_DATA,
                 R.string.s_usr_bgloc,
                 value = bgLocText,
-                isSupported = bgLocGranted
+                isSupported = bgLocGranted,
             ),
         )
     }
