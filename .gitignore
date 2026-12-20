@@ -9,7 +9,7 @@ signing.properties
 /gradlew
 /gradlew.bat
 gradle/wrapper/
-SensorAtlas/
+SensorAtlas
 
 .idea/
 *.iml
