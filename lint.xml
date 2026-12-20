@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <issue id="HardcodedText" severity="error" />
+    <issue id="UnusedResources" severity="error" />
+    <issue id="UnusedIds" severity="error" />
+    <issue id="StaticFieldLeak" severity="fatal" />
+    <issue id="HandlerLeak" severity="fatal" />
+    <issue id="UseCompoundDrawables" severity="error" />
+    <issue id="Overdraw" severity="error" />
+    <issue id="ObsoleteSdkInt" severity="error" />
+    <issue id="NewApi" severity="fatal" />
+    <issue id="InlinedApi" severity="error" />
+    <issue id="MissingPermission" severity="fatal" />
+    <issue id="LogNotTimber" severity="warning" />
+    <issue id="StopShip" severity="fatal" />
+</lint>
