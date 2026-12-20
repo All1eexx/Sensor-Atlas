@@ -6,23 +6,32 @@ signing.properties
 *.p12
 *.pem
 
+/gradlew
+/gradlew.bat
+gradle/wrapper/
+SensorAtlas/
+
 .idea/
-.gradle/
-.kotlin/
 *.iml
 .navigation/
+captures/
+*.hprof
 
+.gradle/
+.kotlin/
 build/
+*/build/
 /app/release/
+.externalNativeBuild/
+.cxx/
+
 *.apk
 *.aab
 *.ap_
 *.dex
 *.class
+*.so
 
 .DS_Store
 Thumbs.db
 *.log
-captures/
-.externalNativeBuild/
-.cxx/
