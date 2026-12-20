@@ -51,6 +51,8 @@ android {
         checkTestSources = true
         checkDependencies = true
         lintConfig = file("$rootDir/lint.xml")
+        error += listOf("StringFormatInvalid", "StringFormatCount")
+        abortOnError = true
     }
 }
 

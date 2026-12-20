@@ -4,10 +4,10 @@
     <string name="title_sensors_count">Sensor Atlas (%1$d / %2$d)</string>
     <string name="action_copy">Копировать</string>
     <string name="toast_report_copied">Полный отчёт телеметрии скопирован</string>
-    <string name="search_placeholder">Поиск по датчикам, чипам и модулям…</string>
+    <string name="search_placeholder">Поиск среди %1$d датчиков…</string>
     <string name="btn_test_fingerprint">Тест биометрии</string>
     <string name="btn_test_voice">Голосовой ассистент</string>
-    <string name="filter_only_active">Только активные</string>
+    <string name="filter_only_active">Только активные (%1$d)</string>
     <string name="filter_all_categories">Все категории</string>
     <string name="badge_active">Активен</string>
     <string name="badge_none">Нет</string>
@@ -162,7 +162,7 @@
     <string name="val_vol_fmt">%1$d%% (%2$d / %3$d)</string>
     <string name="val_mic_fmt">Встроенный: %1$s • Гарнитура/BT: %2$s</string>
     <string name="val_wifi_fmt">%1$s • %2$d МГц • %3$d dBm</string>
-    <string name="val_bt_on">Включён (сканирование доступно)</string>
+    <string name="val_bt_on">ВКЛ • BLE: %1$d</string>
     <string name="val_power_fmt">Экономия: %1$s • Экран: %2$s</string>
     <string name="val_scr_fmt">Снимков: %1$d • Запись: %2$s</string>
     <string name="val_net_fmt">Транспорт: %1$s • IP: %2$s</string>
